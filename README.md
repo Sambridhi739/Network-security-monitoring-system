@@ -236,3 +236,34 @@ detection platform.
 Sambridhi
 
 GitHub: https://github.com/Sambridhi739
+
+## Project Screenshots
+
+### Secure SOC Analyst Login
+
+![Login](docs/screenshots/login.png)
+
+### Network Security Monitoring Dashboard
+
+![Dashboard](docs/screenshots/dashboard.png)
+
+### HTTP Traffic Analysis
+
+![Traffic](docs/screenshots/traffic.png)
+
+### Alert Severity Distribution
+
+![Severity](docs/screenshots/severity.png)
+
+### Correlated Investigation Cases
+
+![Correlation](docs/screenshots/correlation.png)
+
+### Cisco Configuration Security Audit
+
+![Cisco Audit](docs/screenshots/cisco-audit.png)
+
+### Automated Incident Report
+
+![Incident Report](docs/screenshots/incident-report.png)
+
