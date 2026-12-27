@@ -31,3 +31,7 @@ fix_*.py
 
 .vscode/
 .idea/
+
+# Nano recovery files
+*.save
+*.save.*
